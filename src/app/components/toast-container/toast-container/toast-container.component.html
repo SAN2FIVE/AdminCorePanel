@@ -1,0 +1,10 @@
+<c-toaster placement="top-end" position="fixed" style="z-index: 1080;">
+    <c-toast *ngFor="let toast of toasts$ | async" [color]="toast.color ?? ''" [delay]="toast.delay ?? 5000"
+        [autohide]="toast.autohide ?? true" [fade]="toast.fade ?? true"
+        (visibleChange)="$event === false ? toastService.remove(toast) : null" visible>
+        <c-toast-header>
+            <strong class="me-auto">{{ toast.header }}</strong>
+        </c-toast-header>
+        <c-toast-body>{{ toast.body }}</c-toast-body>
+    </c-toast>
+</c-toaster>

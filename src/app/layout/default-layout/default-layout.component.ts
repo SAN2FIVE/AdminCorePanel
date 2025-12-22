@@ -16,6 +16,7 @@ import {
 } from '@coreui/angular';
 
 import { DefaultFooterComponent, DefaultHeaderComponent } from './';
+import { ToastContainerComponent } from '../../components/toast-container/toast-container/toast-container.component';
 import { navItems } from './_nav';
 
 function isOverflown(element: HTMLElement) {
@@ -44,7 +45,8 @@ function isOverflown(element: HTMLElement) {
     NgScrollbar,
     RouterOutlet,
     RouterLink,
-    ShadowOnScrollDirective
+    ShadowOnScrollDirective,
+    ToastContainerComponent
   ]
 })
 export class DefaultLayoutComponent {
